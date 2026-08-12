@@ -15,6 +15,16 @@ A scalable, production-ready RESTful API built with Express.js, TypeScript, Pris
 
 ---
 
+
+admin email and pass: 
+{
+  "email": "user@test.com",
+  "password": "password123"
+}
+
+
+---
+
 ## Project Architecture
 
 server/  
